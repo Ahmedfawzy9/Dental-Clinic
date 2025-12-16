@@ -1,0 +1,785 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url(head.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 10%;
+    display: flex;
+    padding: 1px;
+    width: 100%;
+    background-color: black;
+    box-shadow: 0px 0px 10px 0px black;
+    position: fixed;
+    z-index: 5555555;
+
+}
+
+header span {
+    font-size: large;
+    letter-spacing: 5px;
+    color: white;
+    font-family: system-ui;
+}
+
+table {
+    width: 20%;
+}
+
+header .logo img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+header ul {
+    width: 60%;
+    position: absolute;
+    top: 0%;
+    right: 2%;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 10px;
+    font-size: larger;
+    font-family: sans-serif;
+    letter-spacing: 4px;
+    color: goldenrod;
+    padding: 10px 5px;
+
+}
+
+header ul li {
+    padding: 10px 5px;
+}
+
+header ul li a {
+    font-size: larger;
+    font-family: sans-serif;
+    letter-spacing: 4px;
+    color: goldenrod;
+    text-decoration: none;
+    padding: 20px 10px;
+}
+
+li:hover {
+    background-color: rgb(0, 0, 130);
+    padding: 10px 5px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.color {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.445);
+    z-index: 9999;
+    width: 100%;
+    height: 100vh;
+    font-size: 50px;
+}
+
+.background {
+    background-image: url(8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+
+
+.color::after {
+    position: absolute;
+    left: 40%;
+    border-right: solid 1px goldenrod;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    top: 50%;
+    font-size: 50px;
+    color: white;
+    content: "f";
+    animation-name: xx;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes xx {
+    0% {
+        content: "D";
+    }
+
+    6.66666667% {
+        content: "De";
+    }
+
+    13.3333333% {
+        content: "Den";
+    }
+
+    20% {
+        content: "Dent"
+    }
+
+    26.66666667% {
+        content: "Denti"
+    }
+
+    33.3333334% {
+        content: "Dentis"
+    }
+
+    40.0000001% {
+        content: "Dentist";
+    }
+
+    46.6666668% {
+        content: "Dentist ";
+    }
+
+    53.3333335% {
+        content: "Dentist C";
+    }
+
+    60.0000002% {
+        content: "Dentist Cl";
+    }
+
+    66.6666669% {
+        content: "Dentist Cli";
+    }
+
+    73.3333336% {
+        content: "Dentist Clin";
+    }
+
+    80.0000003% {
+        content: "Dentist Clini";
+    }
+
+    86.666667% {
+        content: "Dentist Clinic";
+    }
+
+    93.3333337% {
+        content: "Dentist Clinica";
+    }
+
+    100% {
+        content: "Dentist Clinical";
+    }
+
+}
+
+.about {
+    position: relative;
+}
+
+.about h2 {
+    margin-left: 42%;
+}
+
+.about h2::after {
+
+    font-size: 40px;
+    position: absolute;
+    content: "A";
+    animation-name: write99;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes write99 {
+    0% {
+        content: "A";
+    }
+
+    5% {
+        content: "Ab";
+    }
+
+    10% {
+        content: "Abo";
+    }
+
+    15% {
+        content: "Abou"
+    }
+
+    20% {
+        content: "About "
+    }
+
+    25% {
+        content: "About U"
+    }
+
+    30% {
+        content: "About Us";
+    }
+
+    35% {
+        content: "About Us.";
+    }
+
+    40% {
+        content: "About Us..";
+    }
+
+    50% {
+        content: "About Us...";
+    }
+
+    55% {
+        content: "About Us....";
+    }
+}
+
+.father {
+    margin-left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.sis1{
+    display: none;
+    width: 50%;
+    box-shadow: 0px 0px 10px 0px black;
+
+}
+.sis2{
+    display: none;
+    margin-left:2.5% ;
+    width: 50%;
+    box-shadow: 0px 0px 10px 0px black;
+
+}
+
+.about1 {
+    width: 100%;
+    margin-left: 7%;
+}
+
+.about1 td h1 {
+    font-family: Arial;
+    color: darkblue;
+    margin-left: 1%;
+}
+
+.about1 td p {
+    font-family: Arial;
+    color: rgb(0, 140, 255);
+    margin-left: 1%;
+}
+
+.about1 td button {
+    margin-top: 1%;
+    margin-left: 1%;
+    background-color: darkblue;
+    color: #fff;
+    border: solid 1px darkblue;
+    width: 27%;
+    height: 5vh;
+    font-size: 17px;
+    border-radius: 10px;
+}
+
+
+.write2 {
+    position: relative;
+}
+
+.write2 h2 {
+    margin-left: 45%;
+}
+
+h2::after {
+
+    font-size: 40px;
+    position: absolute;
+    content: "S";
+    animation-name: write2;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes write2 {
+    0% {
+        content: "S";
+    }
+
+    5% {
+        content: "Se";
+    }
+
+    10% {
+        content: "Ser";
+    }
+
+    15% {
+        content: "Serv"
+    }
+
+    20% {
+        content: "Servi"
+    }
+
+    25% {
+        content: "Servic"
+    }
+
+    30% {
+        content: "Service";
+    }
+
+    35% {
+        content: "Services";
+    }
+
+    40% {
+        content: "Services.";
+    }
+
+    50% {
+        content: "Services..";
+    }
+
+    55% {
+        content: "Services...";
+    }
+}
+
+.father1 {
+    margin-left: 2.5%;
+    width: 95%;
+    height: 65vh;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.son {
+    opacity: 0;
+    transform: translateX(2000px);
+    transition: 3s;
+    overflow: hidden;
+    width: 55%;
+    height: 65vh;
+}
+
+.son p {
+    font-size: 25px;
+}
+
+.son p span {
+    font-weight: bold;
+    color: darkblue;
+}
+
+.img {
+    width: 45%;
+    height: 65vh;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateX(-2000px);
+    transition: 3s;
+    overflow: hidden;
+}
+
+.img .im1 {
+    border-radius: 10px;
+
+    width: 100%;
+    height: 65vh;
+    border: solid 1px;
+    background-image: url(dentist-and-kid-patient-1024x640.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation-name: pic1;
+    animation-direction: alternate-reverse;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes pic1 {
+    0% {
+        background-image: url(dentist-and-kid-patient-1024x640.jpg);
+    }
+
+    10% {
+        background-image: url(white.gif);
+    }
+
+    20% {
+        background-image: url(swedesh-dental-center.jpg);
+    }
+
+    30% {
+        background-image: url(white.gif);
+    }
+
+    40% {
+        background-image: url(wzWzMK-CDCWvS-dentalMobile.jpg);
+    }
+
+    50% {
+        background-image: url(white.gif);
+    }
+
+    60% {
+        background-image: url(qRfHzr-zHgOpW-3.jpg);
+    }
+
+    70% {
+        background-image: url(white.gif);
+    }
+
+    80% {
+        background-image: url(img4.png);
+    }
+
+}
+
+.facebook {
+    background-image: url(1279052_facebook_icon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 5%;
+    z-index: 548999999999999;
+    height: 10vh;
+    display: flex;
+    position: fixed;
+    border: none;
+    margin-top: 9%;
+    margin-left: 1%;
+    background-color: rgba(0, 0, 0, 0);
+    cursor: pointer;
+}
+
+.whatsapp {
+    background-image: url(3225179_app_logo_media_popular_social_icon.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 5%;
+    z-index: 548999999999999;
+    height: 10vh;
+    display: flex;
+    position: fixed;
+    border: none;
+    margin-top: 14%;
+    margin-left: 1%;
+    background-color: rgba(0, 0, 0, 0);
+    cursor: pointer;
+}
+.none{
+    display: none;
+}
+
+.location {
+
+    background-image: url(seo_icons-26-256.webp);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 5%;
+    z-index: 548999999999999;
+    height: 10vh;
+    display: flex;
+    position: fixed;
+    border: none;
+    margin-top: 4%;
+    margin-left: 1.1%;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.row {
+    cursor: pointer;
+    width: 5%;
+    z-index: 548999999999999;
+    height: 7vh;
+    display: flex;
+    position: fixed;
+    border: none;
+    margin-top: 15%;
+    margin-left: 1%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px black ;
+    text-align: center;
+    align-items: center;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    cursor: pointer;
+}
+
+.SC {
+    margin-top: 27%;
+    margin-left: 92%;
+    display: flex;
+    position: fixed;
+    width: 7%;
+    height: 40vh;
+    z-index: 548999999999999;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.projects {
+    font-size: 250%;
+    font-family: sans-serif;
+    display: block;
+    
+
+}
+
+.inp {
+    text-align: left;
+    background-color: white;
+    width: auto;
+    font-size: 40%;
+    margin-left: 10%;
+    padding: 15px;
+    width: 80%;
+    height: 50px;
+    font-size: 30px;
+    display: block;
+}
+
+
+.u{
+    margin-left: 10%;
+
+}
+
+.m {
+    width: 25%;
+    height: 10vh;
+    font-size: 40px;
+    text-align: left;
+    background-color: black;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 35%;
+    letter-spacing: 3px;
+}
+.a{
+    opacity: 0;
+    transform: translateX(2000px);
+    transition: 3s;
+    overflow: hidden;
+}
+.b{
+    opacity: 0;
+    transform: translateX(-2000px);
+    transition: 6s;
+    overflow: hidden;
+}
+.c{
+    opacity: 0;
+    transform: translateX(2000px);
+    transition: 9s;
+    overflow: hidden;
+}
+.d{
+    opacity: 0;
+    transform: translateX(-2000px);
+    transition: 12s;
+    overflow: hidden;
+}
+
+.m:hover {
+    color: #fff;
+    background-color: rgb(163, 163, 163);
+    cursor: pointer
+}
+.about99 {
+    position: relative;
+}
+
+.about99 h2 {
+    margin-left: 42%;
+}
+
+.about99 h2::after {
+
+    font-size: 40px;
+    position: absolute;
+    content: "R";
+    animation-name: write6;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+/* Reservation */
+@keyframes write6 {
+    0% {
+        content: "R";
+    }
+
+    5% {
+        content: "Re";
+    }
+
+    10% {
+        content: "Res";
+    }
+
+    15% {
+        content: "Rese"
+    }
+
+    20% {
+        content: "Reser"
+    }
+
+    25% {
+        content: "Reserv"
+    }
+
+    30% {
+        content: "Reserva";
+    }
+
+    35% {
+        content: "Reservat";
+    }
+
+    40% {
+        content: "Reservati";
+    }
+
+    50% {
+        content: "Reservatio";
+    }
+
+    55% {
+        content: "Reservation";
+    }
+    
+    60% {
+        content: "Reservation.";
+    }
+    65% {
+        content: "Reservation..";
+    }
+}
+
+.div {
+    width: 100%;
+    height: 10vh;
+    padding: 0% 5%;
+    justify-content: space-around;
+    background:linear-gradient(90deg,#fff,blue);
+}
+
+.phone {
+    height: 8vh;
+}
+
+.hover {
+    cursor: pointer;
+}
+
+.number {
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 2px;
+    padding-left: 5%;
+}
+
+.hover:hover {
+    color: rgb(228, 204, 27);
+}
+
+.gmail {
+    color: #000;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 2px;
+    padding-left: 5%;
+}
+
+.email {
+    color:black;
+    height: 4vh;
+}
+
+.clock {
+    height: 4vh;
+}
+
+.time {
+    color: black;
+    height: 4vh;
+}
+
+.facebook1 {
+    color: #000;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 2px;
+    padding-left: 5%;
+    color: gray;
+    height: 7vh;
+}
+
+.facebook1:hover {
+    background-image: url(1233013_facebook_icon.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    height: 7vh;
+    color: #fff;
+}
+
+.twitter {
+    width: 6vh;
+    padding: 0% 5%;
+}
+.twitter:hover {
+    background-image: url(5.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 7vh;
+    color: #fff;
+}
+
+.youtube {
+    width: 6vh;
+}
+.youtube:hover {
+    background-image: url(6.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 7vh;
+    color: #fff;
+}
+
+.instagram {
+    width: 7vh;
+}
+.instagram:hover {
+    background-image: url(3225191_app_instagram_logo_media_popular_icon.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 9vh;
+    color: #fff;
+}

@@ -1,0 +1,132 @@
+{HTML
+    <table class="div">
+        <tr>
+            <td class="hover">
+                <img class="phone" src="352510_local_phone_icon.png" alt="">
+            </td>
+            <td>
+                <span class="number">+201141075918</span>
+            </td>
+            <td>
+                <img class="email" src="2674096_object_email_web_essential_icon.png" alt="">
+            </td>
+            <td>
+                <span class="gmail">info@OmarBahaa.Clinic</span>
+            </td>
+            <td>
+                <img class="clock" src="clock-256.webp" alt="">  
+                </td>
+                <td>
+                <span class="time">Sat - Thu 2:00pm - 11:00pm / Friday - CLOSED</span>   
+                </td>
+                <td>
+                    <img class="facebook" src="216078_facebook_social_icon.png" alt="">
+                </td>
+                <td>
+                    <img class="twitter" src="6214703_bird_logo_twitter_icon.png" alt="">
+                </td>                <td>
+                    <img class="instagram" src="9026811_instagram_logo_thin_icon.png" alt="">
+                </td>                <td>
+                    <img class="youtube" src="1820429_brand_logo_network_social_youtube_icon.png" alt="">
+                </td>
+        </tr>
+    </table>
+}
+{CSS
+
+.div {
+    width: 100%;
+    padding: 0% 5%;
+    justify-content: space-around;
+}
+
+.phone {
+    width: 8vh;
+
+}
+
+.hover {
+    cursor: pointer;
+}
+
+.number {
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 2px;
+    padding-left: 5%;
+}
+
+.hover:hover {
+    color: rgb(228, 204, 27);
+}
+
+.gmail {
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 2px;
+    padding-left: 5%;
+    color: gray;
+}
+
+.email {
+    color: gray;
+    width: 4vh;
+}
+
+.clock {
+    width: 4vh;
+}
+
+.time {
+    color: gray;
+    width: 4vh;
+}
+
+.facebook {
+    width: 7vh;
+}
+
+.facebook:hover {
+    background-image: url(1279052_facebook_icon.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 7vh;
+    color: #fff;
+}
+
+.twitter {
+    width: 6vh;
+    padding: 0% 5%;
+}
+.twitter:hover {
+    background-image: url(5.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 7vh;
+    color: #fff;
+}
+
+.youtube {
+    width: 6vh;
+}
+.youtube:hover {
+    background-image: url(6.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 7vh;
+    color: #fff;
+}
+
+.instagram {
+    width: 7vh;
+}
+.instagram:hover {
+    background-image: url(3225191_app_instagram_logo_media_popular_icon.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 9vh;
+    color: #fff;
+}
+}
